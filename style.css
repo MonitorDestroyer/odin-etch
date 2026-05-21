@@ -1,0 +1,46 @@
+body {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: stretch;
+
+    margin: 0;
+    height: 100vh;
+}
+
+.header {
+    background-color: lightgray;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 8px;
+}
+
+.title {
+    font-size: 32px;
+    font-weight: 900;
+}
+
+.reset {
+    font-size: 20px;
+    padding: 4px;
+    border: 1px solid black;
+}
+
+.reset:hover {
+    cursor: pointer;
+}
+
+.content {
+    align-self: center;
+    display: flex;
+    flex-direction: column;
+}
+
+.row {
+    display: flex;
+}
+
+.col {
+    box-sizing: border-box;
+}
